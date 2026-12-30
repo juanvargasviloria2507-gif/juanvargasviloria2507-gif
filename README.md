@@ -5,7 +5,7 @@
 **Full Stack Developer** · Barranquilla, Colombia
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/juan-isaias-vargas-vilora-34279732b/)
-[![Correo](https://img.shields.io/badge/Correo-161b22?style=for-the-badge&logo=gmail&logoColor=58a6ff)](mailto:juanvargasviloria2507@gmail.com)
+[![Correo](https://img.shields.io/badge/Correo-161b22?style=for-the-badge&logo=gmail&logoColor=58a6ff)](https://mail.google.com/mail/?view=cm&fs=1&to=juanvargasviloria2507@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/juanvargasviloria2507-gif)
 
 </div>
@@ -85,5 +85,5 @@
 
 ¿Tienes un proyecto en mente o ganas de construir algo desde cero? **De la idea al código: contáctame y lo hacemos realidad.**
 
-- **Correo:** [juanvargasviloria2507@gmail.com](mailto:juanvargasviloria2507@gmail.com)
+- **Correo:** [juanvargasviloria2507@gmail.com](https://mail.google.com/mail/?view=cm&fs=1&to=juanvargasviloria2507@gmail.com)
 - **LinkedIn:** [/in/juan-isaias-vargas-vilora-34279732b](https://www.linkedin.com/in/juan-isaias-vargas-vilora-34279732b/)
